@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+body {
+  background: #f3fbe9;
+  color: #3c3c3c;
+  font-family: 'Cherry Swash', cursive;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 480px;
+  margin: 2em auto;
+  padding: 2em;
+  background: rgba(255, 240, 245, 0.8);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.2em;
+  text-align: center;
+  color: #8c5738;
+}
+
+label {
+  display: block;
+  margin: 1em 0 0.5em;
+  font-size: 1.1em;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.6em;
+  border: 2px solid #f7c6d0;
+  border-radius: 8px;
+  font-size: 1em;
+  background: #ffffff;
+}
+
+button {
+  margin: 1.5em auto;
+  display: block;
+  background: #d6e8c3;
+  color: #5b3a23;
+  font-size: 1.2em;
+  font-family: 'Pacifico', cursive;
+  padding: 0.8em 1.5em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #b8d7a3;
+  transform: scale(1.03);
+}
+
+.results {
+  margin-top: 2em;
+  padding: 1em;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #eaeaea;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+.results strong {
+  color: #8c5738;
+}
